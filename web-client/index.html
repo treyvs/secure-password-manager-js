@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Secure Password Manager</title>
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- React and ReactDOM -->
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    
+    <!-- Tailwind for quick styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-900 text-white h-screen flex justify-center items-center">
+    <div id="root" class="w-full max-w-4xl h-full p-4 flex flex-col"></div>
+
+    <!-- Logic Scripts -->
+    <!-- 1. Load the Core Logic Library first -->
+    <script src="password-manager-web.js"></script>
+    
+    <!-- 2. Load the Main App Script second -->
+    <script src="App.js"></script>
+</body>
+</html>
